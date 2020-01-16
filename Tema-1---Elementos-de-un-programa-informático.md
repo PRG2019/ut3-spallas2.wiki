@@ -2,6 +2,7 @@
 2- Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 3- Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
 4- Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división.
+
 5- Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
 6- Escribir un programa que calcule el volumen y el área de una esfera. (v=43/Pr3, s=4P/l2)
 7- Toma como dato de entrada un número que corresponde a la longitud de un radio y nos calcula y escribe la longitud de la circunferencia, el área del círculo y el volumen de la esfera que se corresponden con dicho radio. l=2pr a=pr2 v=4/3 p r3
