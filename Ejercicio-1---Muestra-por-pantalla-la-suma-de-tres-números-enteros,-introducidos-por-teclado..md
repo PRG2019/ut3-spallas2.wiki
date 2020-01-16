@@ -1,1 +1,0 @@
-Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
